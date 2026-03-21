@@ -15,5 +15,7 @@
         "junit",
         "mockito"
     ],
-    "java.configuration.updateBuildConfiguration": "interactive"
+    "java.configuration.updateBuildConfiguration": "interactive",
+    "errorLens.enabled": false,
+    "java.debug.settings.onBuildFailureProceed": true
 }
